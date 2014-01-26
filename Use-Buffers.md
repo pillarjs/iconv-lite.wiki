@@ -1,1 +1,1 @@
-# Why you must give `decode()` a buffer, not a string
+### Why you must give `decode()` a buffer, not a string
