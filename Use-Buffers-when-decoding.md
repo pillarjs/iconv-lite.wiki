@@ -28,7 +28,7 @@ Before being decoded with `iconv.decode` function, the original resource was (un
 
 The same conversion is done behind the scenes if you call `res.setEncoding('utf8');`.
 
-Not only the double-decoding will lead to wrong results, it is also nearly impossible to restore original bytes (utf8 conversion is lossy), so even `iconv.decode(new Buffer(body, 'utf8'), 'win1252')` will not help.
+Not only double-decoding leads to wrong results, it is also nearly impossible to restore original bytes because utf8 conversion is lossy, so even `iconv.decode(new Buffer(body, 'utf8'), 'win1252')` will not help.
 
 ### Solution
 **Keep original `Buffer`-s and provide them to `iconv.decode`. Use [`Buffer.concat()`](http://nodejs.org/api/buffer.html#buffer_class_method_buffer_concat_list_totallength) if needed.**
