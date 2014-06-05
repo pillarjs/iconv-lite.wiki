@@ -54,3 +54,9 @@ http.get("http://website.com/", function(res) {
   });
 });
 ```
+
+
+### What if you know what you're doing and just want to mute the warning?
+```javascript
+iconv.skipDecodeWarning = true;
+```
