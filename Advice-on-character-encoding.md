@@ -1,5 +1,4 @@
-# TL;DR
- 
+
  * Read [Joel Spolsky's Guide to Unicode and Character Sets](http://www.joelonsoftware.com/articles/Unicode.html).
  * All external resources (files, http pages, etc) are **byte sequences**, and are naturally represented in Node.js program as `Buffer`s or `Stream`s of `Buffer`s.
  * When you **read** from external resource and want to operate on strings:
