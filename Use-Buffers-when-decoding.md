@@ -30,6 +30,8 @@ The same conversion is done behind the scenes if you call `res.setEncoding('utf8
 
 Not only double-decoding leads to wrong results, it is also nearly impossible to restore original bytes because utf8 conversion is lossy, so even `iconv.decode(new Buffer(body, 'utf8'), 'win1252')` will not help.
 
+Note: theoretically, if you use 'binary' encoding to first decode to strings, then feed them to `decode`, you get the correct results. This is a bad practice because it's slower, it's mixing concepts and ['binary' encoding is deprecated](http://nodejs.org/api/buffer.html#buffer_buffer).
+
 ### Solution
 **Keep original `Buffer`-s and provide them to `iconv.decode`. Use [`Buffer.concat()`](http://nodejs.org/api/buffer.html#buffer_class_method_buffer_concat_list_totallength) if needed.**
 
