@@ -2,7 +2,7 @@
  * Single-byte:
    * Windows codepages: 874, 1250-1258 (aliases: cpXXX, winXXX, windowsXXX)
    * ISO codepages: ISO-8859-1 - ISO-8859-16
-   * IBM codepages: 437, 737, 775, 850, 852, 855-858, 860-866, 869, 922, 1046, 1124, 1125, 1129, 1133, 1161-1163 (aliases cpXXX, ibmXXX)
+   * IBM codepages: 437, 737, 775, 808, 850, 852, 855-858, 860-866, 869, 922, 1046, 1124, 1125, 1129, 1133, 1161-1163 (aliases cpXXX, ibmXXX)
    * Mac codepages: maccroatian, maccyrillic, macgreek, maciceland, macroman, macromania, macthai, macturkish, macukraine, maccenteuro, macintosh
    * KOI8 codepages: koi8-r, koi8-u, koi8-ru, koi8-t
    * Miscellaneous: armscii8, rk1048, tcvn, georgianacademy, georgianps, pt154, viscii, iso646cn, iso646jp, hproman8, tis620
