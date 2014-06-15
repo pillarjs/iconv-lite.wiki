@@ -1,4 +1,5 @@
- * Node.js Native encodings: utf8, ucs2, ascii, binary, base64, hex
+ * Node.js Native encodings: utf8, ucs2 / utf16le, ascii, binary, base64, hex
+ * Unicode: UTF-16BE, UTF-16 (with BOM)
  * Single-byte:
    * Windows codepages: 874, 1250-1258 (aliases: cpXXX, winXXX, windowsXXX)
    * ISO codepages: ISO-8859-1 - ISO-8859-16
