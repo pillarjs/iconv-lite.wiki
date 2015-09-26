@@ -20,5 +20,6 @@ Current (deprecated, bad)          | Supported equivalent
 `stream.setEncoding(enc)`          | `stream = stream.pipe(iconv.decodeStream(enc))`
 `fs.createReadStream(file, enc)`   | `fs.createReadStream(file).pipe(iconv.decodeStream(enc))`
 
-
+### More information
+Issues: [#105](https://github.com/ashtuchkin/iconv-lite/pull/105), [nodejs/node#2835](https://github.com/nodejs/node/issues/2835)
 
