@@ -1,7 +1,10 @@
-> **TL;DR** `extendNodeEncodings()` doesn't work in Node v4+. You'll need to update your code to use `encode` and `decode` functions directly.
+### TL;DR: `extendNodeEncodings()` doesn't work with Node v4+. You'll need to update your code to use `encode` and `decode` functions directly.
 
 ### Context
-In Node v4, `Buffer` inherits directly from `Uint8Array` and all string conversion routines are hidden in local scopes, so it's not possible to use patching machinery of `extendNodeEncodings` function. It was arguably a hack from the very beginning, so we cannot blame Node authors for it. I'll work with Node community to create an officially supported way of extending encoding set.
+In Node v4, `Buffer` inherits directly from `Uint8Array` and all string conversion routines are hidden in local scopes, so it's not possible to use patching machinery of `extendNodeEncodings` function. It was arguably a hack from the very beginning, so we cannot blame Node authors for it. We'll work with Node community to create an officially supported way of extending encoding set.
+
+### What will happen if I don't change the code?
+Utf8 will be used instead. This is the default behavior when you give an unknown encoding to Node.
 
 ### Conversion table
 > NOTE: Streaming API works without changes.
