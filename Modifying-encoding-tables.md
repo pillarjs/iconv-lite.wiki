@@ -1,4 +1,4 @@
-Sometimes you need to adjust existing encoding tables. Here's a small overview of how to do that (thanks @btsimonh in #226 for writing it down).
+Sometimes you need to adjust existing encoding tables. Here's a small overview of how to do that (thanks @btsimonh in [#226](https://github.com/ashtuchkin/iconv-lite/issues/226) for writing it down).
 
 In order to add a DBCS table based on another, you need to do a few things:
  * 1 you need to call iconv.getCodec(); so that iconv.encodings exists.
